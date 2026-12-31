@@ -1,0 +1,4 @@
+build
+.git
+firmware/out
+*.img
