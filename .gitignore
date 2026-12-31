@@ -1,0 +1,10 @@
+build/
+*.rom
+firmware/out/
+*.img
+*.fd
+*.pkg.tar.zst
+*.tar.xz
+*.tar.zst
+__pycache__/
+*.pyc

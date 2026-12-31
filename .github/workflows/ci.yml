@@ -1,0 +1,15 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: install gnu-efi and OVMF
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc make gnu-efi python3 qemu-system-x86 ovmf mtools dosfstools zstd
+      - name: host tests, EFI binary, QEMU smoke
+        run: make test efi qemu
